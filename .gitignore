@@ -1,0 +1,35 @@
+# Entorno y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Figuras y gráficos generados
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+
+# Documentos fuente y resultados generados por IA
+*.pdf
+/Metodologia_Reconstruccion_CHS031*.md
+/Plan_CHS031_v2.md
+/data/tesis_anexo03_resumen.md
+/output/*.md
+
+# Registros de ejecución
+/logs/
+*.log
+
+# Salidas temporales de OpenDSS y duplicados de gráficos
+*.DSV
+*.dbl
+DSSViewIntercom.Txt
+/output/output/
+
+# Archivos locales del sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
