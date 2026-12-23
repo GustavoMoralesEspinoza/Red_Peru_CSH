@@ -2,8 +2,6 @@
 
 Modelo trifásico en **OpenDSS** del alimentador de media tensión **CHS031** (Hidrandina, Chimbote, Perú), listo para estudios de flujo de potencia, perfiles de tensión 24 h, pérdidas e integración de recursos energéticos distribuidos.
 
-![Topología de la red CHS031](output/red_chs031.png)
-
 ## Datos base de la red
 
 | Parámetro | Valor |

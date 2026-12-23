@@ -18,7 +18,8 @@ __pycache__/
 /data/tesis_anexo03_resumen.md
 /output/*.md
 
-# Registros de ejecución
+# Scripts y registros de ejecución
+/scripts/
 /logs/
 *.log
 
