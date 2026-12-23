@@ -1,0 +1,19 @@
+# Archivos temporales generados por OpenDSS
+DSSViewIntercom.Txt
+*.dbl
+*.DSV
+*.EXP
+*_EXP_*.CSV
+DI_yr_*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
